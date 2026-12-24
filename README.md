@@ -4,6 +4,11 @@ Bienvenue sur le dépôt officiel de **StockLibre**, un projet d'hébergement we
 
 ---
 
+## Statut du serveur :
+🟢 Ouvert !
+
+---
+
 ## 🌐 Accès rapide
 
 * **Accéder à la plateforme de stockage :** [Ouvrir le serveur](https://trycloudflare.com) *(Lien mis à jour régulièrement)*
