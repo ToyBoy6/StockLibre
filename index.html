@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Cloud - Stockage de fichiers gratuit</title>
+    <style>
+        /* Styles généraux (Thème sombre moderne) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* Section principale (Hero) */
+        header {
+            text-align: center;
+            padding: 80px 20px 60px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 40px;
+        }
+
+        /* Conteneur des boutons */
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        /* Bouton principal (Accès au serveur) */
+        .btn-primary {
+            background-color: #3b82f6;
+            color: white;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+        }
+
+        /* Bouton secondaire (Inscription) */
+        .btn-secondary {
+            background-color: #1e293b;
+            color: #f8fafc;
+            border: 1px solid #334155;
+        }
+
+        /* Section des avantages */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 20px auto 60px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        /* Pied de page */
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- MODIFIE LE NOM DE TON PROJET ICI -->
+        <h1>StockLibre</h1>
+        
+        <p class="subtitle">
+            Stockez, partagez et accédez à vos fichiers simplement depuis n'importe quel appareil, sans abonnement et en toute sécurité.
+        </p>
+
+        <div class="buttons">
+            <!-- ===================================================================== -->
+            <!-- 1. MODIFIE LE LIEN DE TON SERVEUR CLOUDFLARE ENTRE LES GUILLEMETS CI-DESSOUS -->
+            <a href="https://pursuit-baltimore-ones-ntsc.trycloudflare.com/" class="btn btn-primary" target="_blank">
+                Accéder au stockage
+            </a>
+            <!-- ===================================================================== -->
+
+
+            <!-- ===================================================================== -->
+            <!-- 2. MODIFIE LE LIEN DE TON FORMULAIRE D'INSCRIPTION ENTRE LES GUILLEMETS CI-DESSOUS -->
+            <a href="https://forms.gle/zRiJ85CSWHTthes5A" class="btn btn-secondary" target="_blank">
+                Demander un compte
+            </a>
+            <!-- ===================================================================== -->
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="card">
+            <h3>100 % Gratuit</h3>
+            <p>Un espace de stockage mis à disposition gratuitement, hébergé sur un serveur dédié sans frais cachés.</p>
+        </div>
+        <div class="card">
+            <h3>Accès partout</h3>
+            <p>Envoyez et téléchargez vos documents depuis votre ordinateur, tablette ou smartphone via votre navigateur.</p>
+        </div>
+        <div class="card">
+            <h3>Connexion sécurisée</h3>
+            <p>Toutes les données transitent par un tunnel chiffré (HTTPS) avec un accès protégé par identifiant et mot de passe.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Mon Cloud Personnel — Projet d'hébergement privé
+    </footer>
+
+</body>
+</html>
